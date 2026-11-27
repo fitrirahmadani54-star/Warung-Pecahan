@@ -1,0 +1,6 @@
+{
+  "name": "Misi Warung Emak: Pecahan Jadi Bulat",
+  "description": "Game edukasi petualangan anak-anak ke warung untuk belajar mengubah dan melengkapi pecahan menjadi bilangan bulat utuh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
